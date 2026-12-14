@@ -114,3 +114,21 @@ main {
     object-fit: cover;
   }
 }
+#project-btn:hover{
+  transform: scale(0.8);
+  cursor:grab;
+  background-color: rgb(59, 133, 133);
+}
+#contact-btn:hover{
+  transform: scale(0.7);
+  cursor:pointer;
+  background-color: burlywood;
+
+}
+img:hover{
+  transform: scale(0.8);
+  transition: 4s;
+}
+.btn:hover{
+    transform: scale(0.8);
+}
